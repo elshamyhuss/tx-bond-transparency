@@ -110,7 +110,7 @@ export default function Wizard(p: Props) {
                 <p id={`date-${i}-msg`} className="usa-error-message">{electionDateProblem(e.type, e.date)}</p>
                 {e.propositions.map((pr, k) => (
                   <fieldset key={k} className="usa-fieldset margin-top-2">
-                    <legend className="usa-legend usa-legend--large">Proposition {pr.letter}</legend>
+                    <legend className="usa-legend text-bold">Proposition {pr.letter}</legend>
                     <label className="usa-label" htmlFor={`purpose-${i}-${k}`}>Purpose</label>
                     <select className="usa-select" id={`purpose-${i}-${k}`} value={pr.purpose} onChange={(ev) => setProp(i, k, { purpose: ev.target.value })}>
                       <option value="instructional_facilities">School facilities</option><option value="technology">Technology</option><option value="stadium">Stadium / athletics</option>

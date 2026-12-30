@@ -1,0 +1,21 @@
+.prototype-banner { background: #fff3c4; border-bottom: 1px solid #e5c100; padding: .5rem 1rem; font-size: .95rem; }
+.map { height: 460px; border: 1px solid #dfe1e2; border-radius: 4px; }
+.stat-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1rem; margin: 1rem 0; }
+.stat { border: 1px solid #dfe1e2; border-radius: 4px; padding: .75rem 1rem; }
+.stat .value { font-size: 1.6rem; font-weight: 700; display: block; }
+.stat .label { color: #565c65; font-size: .9rem; }
+.badge { display: inline-block; padding: 0 .5rem; border-radius: 2px; font-size: .85rem; font-weight: 600; }
+.badge--pass { background: #ecf3ec; color: #19311e; border: 1px solid #00a91c; }
+.badge--fail { background: #f4e3db; color: #6f3331; border: 1px solid #d54309; }
+.badge--pending { background: #f0f0f0; color: #3d4551; border: 1px solid #a9aeb1; }
+.ballot { font-family: Georgia, serif; background: #f9f9f7; border-left: 4px solid #a9aeb1; padding: .5rem 1rem; max-width: 70ch; }
+.bars { display: flex; gap: .75rem; align-items: flex-end; height: 160px; margin: 1rem 0; }
+.bars .bar { display: flex; flex-direction: column; justify-content: flex-end; width: 5rem; text-align: center; font-size: .85rem; }
+.seg-mo { background: #005ea2; } .seg-is { background: #73b3e7; }
+.legend span { display: inline-block; width: .9rem; height: .9rem; vertical-align: middle; margin: 0 .25rem 0 .75rem; }
+.wizard-steps { list-style: none; padding: 0; display: flex; gap: .5rem; flex-wrap: wrap; }
+.wizard-steps li { padding: .25rem .75rem; border-radius: 2rem; background: #f0f0f0; }
+.wizard-steps li[aria-current="step"] { background: #005ea2; color: #fff; }
+.finding-error { border-left: 4px solid #d54309; padding-left: .75rem; }
+.finding-warning { border-left: 4px solid #ffbe2e; padding-left: .75rem; }
+.usa-table { font-size: .95rem; }
